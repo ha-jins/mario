@@ -1,0 +1,5 @@
+{
+  "name": "Neko Adventure",
+  "description": "A 2D side-scrolling platformer inspired by Super Mario Bros, featuring a detailed pixel art character with 24FPS animations.",
+  "requestFramePermissions": []
+}
